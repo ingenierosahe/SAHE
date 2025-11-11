@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muestrario de Concreto - [Tu Empresa]</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .header {
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .producto {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #007bff;
+        }
+        .btn-descarga {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 5px 0;
+        }
+        .categoria {
+            background: #333;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🏗️ [Nombre de tu Empresa]</h1>
+        <p>Muestrario de Acabados de Concreto - Feria 2024</p>
+    </div>
+
+    <div class="categoria">Concreto Lavado</div>
+    
+    <div class="producto">
+        <h3>LW-04 - Concreto Lavado Mármol Blanco</h3>
+        <p>Árido de mármol blanco 4-8 mm | Base cemento blanco</p>
+        <a href="[LINK-DE-GOOGLE-DRIVE-AQUI]" class="btn-descarga" target="_blank">📥 Descargar Ficha Técnica</a>
+    </div>
+
+    <div class="producto">
+        <h3>LW-05 - Concreto Lavado Basalto</h3>
+        <p>Árido de basalto negro 5-10 mm | Base cemento gris</p>
+        <a href="[LINK-DE-GOOGLE-DRIVE-AQUI]" class="btn-descarga" target="_blank">📥 Descargar Ficha Técnica</a>
+    </div>
+
+    <div class="categoria">Concreto Pulido</div>
+    
+    <div class="producto">
+        <h3>CP-01 - Concreto Pulido Industrial</h3>
+        <p>Acabado espejo | Resistencia alta al tráfico</p>
+        <a href="[LINK-DE-GOOGLE-DRIVE-AQUI]" class="btn-descarga" target="_blank">📥 Descargar Ficha Técnica</a>
+    </div>
+
+    <!-- Agrega más productos según necesites -->
+
+    <div style="text-align: center; margin-top: 30px; color: #666;">
+        <p>¿Necesitas más información? Visítanos en nuestro stand</p>
+    </div>
+</body>
+</html>
